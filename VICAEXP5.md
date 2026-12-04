@@ -36,7 +36,12 @@ To sort even numbers from a given set of numbers using a WHILE loop in an array 
 
 ## Output
 
-<img width="1920" height="1200" alt="VICAEXP5" src="https://github.com/user-attachments/assets/fc9c1927-7a71-44c1-b334-ba09e535ecd7" />
+# FRONT PANEL:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/eee7f56d-0026-48b2-a15d-0e671b233baf" />
+
+
+# BLOCK DIAGRAM:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/d7c9bd73-fdb6-4713-ba2b-9cc4473cbf96" />
 
 ##  Result
 
