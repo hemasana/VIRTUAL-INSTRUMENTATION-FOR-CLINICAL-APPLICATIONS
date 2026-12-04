@@ -36,8 +36,11 @@ To find the sum of 'n' natural numbers using a WHILE loop in LabVIEW.
 <img width="1520" height="1192" alt="image" src="https://github.com/user-attachments/assets/a282b573-6bb1-459b-a171-ca0cb29e77df" />
 
 ## Output
+# BLOCK DIAGRAM:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2e56210e-331d-43e0-8bb3-efabb2100c67" />
 
-<img width="1920" height="1200" alt="VICAEXP4" src="https://github.com/user-attachments/assets/b8b27240-86b6-4123-9f64-0f4fe2ec642c" />
+# FRONT PANEL:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/52cd56a4-bb25-4bb3-adcc-27671ff75ae5" />
 
 ##  Result
 
