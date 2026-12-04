@@ -36,8 +36,12 @@ To find the maximum and minimum values (and their indices) from an array using L
 
 
 ## Output
+# BLOCK DIAGRAM:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/44470366-a68a-4276-8704-d1ca9cb40ee6" />
 
-<img width="1920" height="1200" alt="VICAEXP6" src="https://github.com/user-attachments/assets/3bbcc109-9e5d-4e1e-8f1c-6a43e5981133" />
+# FRONT PANEL:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/3bf8c123-687d-4234-bfb7-f7b31be142d7" />
+
 
 ##  Result
 
