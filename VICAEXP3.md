@@ -37,8 +37,13 @@ To find the sum of 'n' numbers using a FOR loop in LabVIEW.
 
 
 ##  Output
+# FRONT PANEL:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2deb164e-c5c9-47df-82bd-1f4a4e30c775" />
 
-<img width="1920" height="1200" alt="VICAEXP3" src="https://github.com/user-attachments/assets/fda6f26c-8b20-4553-b90a-8955c9f4d1c2" />
+
+# BLOCK DIAGRAM:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/89bd9981-7506-42ca-9589-6575a5e60ab7" />
+
 
 
 ##  Result
