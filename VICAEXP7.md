@@ -1,7 +1,7 @@
 #  Experiment 7 – INSTRUMENTATION OF AN AMPLIFIER TO ACQUIRE AN ECG SIGNAL
 
 ##  Aim
-To acquire and analyze an ECG signal using NI ELVIS Lab VIEW.
+To acquire and analyze an ECG signal using NI ELVIS Lab VIEW..
 
 ---
 
